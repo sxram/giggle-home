@@ -49,7 +49,7 @@ function render(){
  if(state.sort==='newest')filtered.sort((a,b)=>Number(Boolean(b.isNew))-Number(Boolean(a.isNew)));
  if(['az','za'].includes(state.sort))filtered.sort((a,b)=>localizedProduct(a).title.localeCompare(localizedProduct(b).title,language)*(state.sort==='za'?-1:1));
  if(state.sort==='curated'&&state.category==='all'){
-  const featured=['B0HRX2B1KY','4619348944','B0HRSVLGH1','4618937709','B0HRQ1Y14Y','4618955213','4618940193','4617117961','4618949644','B0HQXTZCYX','B0HPLP58W4','4603169815','B0HM32BWGN','4587312441'];
+  const featured=['B0HT6QY1YN','4632147484','B0HRX2B1KY','4619348944','B0HRSVLGH1','4618937709','B0HRQ1Y14Y','4618955213','4618940193','4617117961','4618949644','B0HQXTZCYX','B0HPLP58W4','4603169815','B0HM32BWGN','4587312441'];
   filtered.sort((a,b)=>(featured.includes(a.id)?featured.indexOf(a.id):999)-(featured.includes(b.id)?featured.indexOf(b.id):999));
  }
  grid.replaceChildren(...filtered.map(card));document.querySelector('#count').textContent=filtered.length+' '+(filtered.length===1?t().one:t().many);document.querySelector('#empty').hidden=filtered.length!==0;
@@ -76,13 +76,13 @@ function applyLanguage(){
  set('.hero h1','Kleine Köpfe.<br>Große <span>Fantasie.</span>'+underline,'Little minds.<br>Big <span>imagination.</span>'+underline);
  set('.intro','Ein bisschen wild. Ein bisschen wundervoll.<br>Malabenteuer, Punk-Shirts und bunte Poster –<br>als Lieblingsstück oder direkt zum Ausdrucken.','A little wild. A little wonderful.<br>Coloring adventures, punk tees and colorful posters –<br>as a favorite keepsake or ready to print at home.');
  set('.hero-copy > .button','Produkte entdecken <span>↘</span>','Explore products <span>↘</span>');
- set('.hero-note','Neu dabei: Young Rebels – als Buch und zum Ausdrucken.','New arrival: Young Rebels – as a paperback and printable.');
+ set('.hero-note','Neu dabei: Teenage Rebels – als Buch und zum Ausdrucken.','New arrival: Teenage Rebels – as a paperback and printable.');
  set('.world.punk .eyebrow','FÜR KLEINE REBELLEN','FOR LITTLE REBELS');
  set('.world.punk p','Young Rebels, Junior Rebels &amp; Shirts mit Eigensinn.','Young Rebels, Junior Rebels &amp; tees with attitude.');
  set('.world.kids .eyebrow','FÜR GROSSE TRÄUMER','FOR BIG DREAMERS');
  set('.world.kids p','Dumplings, Tierfreunde &amp; ein Jahr voller Abenteuer.','Dumplings, animal friends &amp; a year of adventures.');
- set('.catalog-heading .eyebrow','UNSERE PRODUKTE · STAND 18.11.2026','OUR PRODUCTS · UPDATED NOVEMBER 18, 2026');
- set('.catalog-intro','Als Buch, zum Anziehen oder zum Selbstausdrucken: Entdecke alle 68 Etsy-Artikel und 17 veröffentlichte Bücher bei Amazon. Digitale Downloads und gedruckte Produkte sind getrennt gekennzeichnet.','As a book, to wear or to print at home: explore all 68 Etsy listings and 17 published books on Amazon. Digital downloads and printed products are clearly labeled.');
+ set('.catalog-heading .eyebrow','UNSERE PRODUKTE · STAND 10.12.2026','OUR PRODUCTS · UPDATED DECEMBER 10, 2026');
+ set('.catalog-intro','Als Buch, zum Anziehen oder zum Selbstausdrucken: Entdecke alle 69 Etsy-Artikel und 18 veröffentlichte Bücher bei Amazon. Digitale Downloads und gedruckte Produkte sind getrennt gekennzeichnet.','As a book, to wear or to print at home: explore all 69 Etsy listings and 18 published books on Amazon. Digital downloads and printed products are clearly labeled.');
  set('.catalog-heading h2','Bunte Bücher, wilde Shirts <i>&amp; mehr.</i>','Colorful books, wild tees <i>&amp; more.</i>');
  set('#sort option[value="newest"]','Neuheiten zuerst','New arrivals first');
  attr('#search','placeholder','Produkte suchen …','Search products …');
@@ -113,7 +113,7 @@ function applyLanguage(){
  attr('.qr-image-link','aria-label','Giggle Home über den QR-Link öffnen','Open Giggle Home using the QR link');
  attr('.qr-image-link img','alt','QR-Code zur Giggle-Home-Webseite','QR code linking to the Giggle Home website');
 
- set('.demo-note','Produktkatalog · Stand 18.11.2026 · Einkauf und aktuelle Preise direkt bei Amazon, Etsy oder Spreadshop.','Product catalog · Updated November 18, 2026 · Shop and check current prices on Amazon, Etsy or Spreadshop.');
+ set('.demo-note','Produktkatalog · Stand 10.12.2026 · Einkauf und aktuelle Preise direkt bei Amazon, Etsy oder Spreadshop.','Product catalog · Updated December 10, 2026 · Shop and check current prices on Amazon, Etsy or Spreadshop.');
  attr('nav','aria-label','Hauptnavigation','Main navigation');attr('.footer-social','aria-label','Giggle Punk auf Social Media','Giggle Punk on social media');attr('.language-switch','aria-label','Sprache wählen','Choose language');
  attr('.worlds','aria-label','Unsere Welten','Our worlds');attr('.world-filters','aria-label','Produktwelt','Product world');attr('.category-filters','aria-label','Produkttyp','Product category');
  attr('#sort','aria-label','Produkte sortieren','Sort products');attr('.endnote-actions','aria-label','Unsere Shops','Our shops');
@@ -122,7 +122,7 @@ function applyLanguage(){
  document.querySelectorAll('.brand,.footer-brand').forEach(a=>a.setAttribute('aria-label',en?'Giggle Home – Home':'Giggle Home – Startseite'));
  attr('.brand-logo','alt','Giggle Home mit lachendem Haus','Giggle Home with smiling house');
  attr('.hero-book img','alt','Giggle Dumplings Regenbogen Ausmalbuch','Giggle Dumplings Rainbow coloring book, German edition');
- attr('.hero-rebels img','alt','Giggle Friends: Junior Rebels Malbuch','Giggle Friends: Junior Rebels coloring book');
+ attr('.hero-rebels img','alt','Giggle Friends: Teenage Rebels Malbuch','Giggle Friends: Teenage Rebels coloring book');
  attr('.hero-shirt img','alt','Punky Dumplings Kinder-T-Shirt','Punky Dumplings kids T-shirt');
  attr('.punk-symbol','alt','Giggle Punk – lachendes Gesicht mit korallroten Haaren und Schriftzug','Giggle Punk – smiling face with coral hair and wordmark');
  attr('.home-symbol','alt','Giggle Home – lachendes Haus mit Schriftzug','Giggle Home – smiling house and wordmark');

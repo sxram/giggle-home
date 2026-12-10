@@ -1109,6 +1109,20 @@ window.PRODUCTS = [
     "isNew": true
   },
   {
+    "id": "B0HT6QY1YN",
+    "title": "Giggle Friends: Teenage Rebels",
+    "description": "40 Punk-Malszenen · Englisch · ab 15 Jahren",
+    "descriptionEn": "40 punk coloring scenes · English · Ages 15+",
+    "image": "assets/products/teenage-rebels-cover.jpg",
+    "world": "punk",
+    "category": "books",
+    "format": "Paperback",
+    "url": "https://www.amazon.com/dp/B0HT6QY1YN",
+    "shop": "Amazon",
+    "verifiedOn": "2026-12-10",
+    "isNew": true
+  },
+  {
     "id": "4619348944",
     "title": "Giggle Friends: Young Rebels – Printable Coloring Book",
     "description": "40 Szenen + Bonusfinale · PDF in A4 & US Letter · Englisch · für Teens und Erwachsene",
@@ -1123,6 +1137,24 @@ window.PRODUCTS = [
     "sourceSection": "Coloring Books",
     "sourceTitle": "Teen Punk Coloring Book Printable, Young Rebels, 40 Scenes + Bonus Finale, A4 & US Letter PDF Download",
     "verifiedOn": "2026-11-18",
+    "isNew": true
+  },
+  {
+    "id": "4632147484",
+    "title": "Giggle Friends: Teenage Rebels – Malbuch zum Ausdrucken",
+    "titleEn": "Giggle Friends: Teenage Rebels – Printable Coloring Book",
+    "description": "40 Punk-Szenen + Bonusfinale · 45 Malvorlagen · PDF in A4 und US Letter",
+    "descriptionEn": "40 punk scenes + bonus finale · 45 coloring pages · A4 & US Letter PDFs",
+    "image": "assets/products/etsy-teenage-rebels-square.jpg",
+    "imageShape": "square",
+    "world": "punk",
+    "category": "printables",
+    "format": "Digitaler Download",
+    "url": "https://www.etsy.com/listing/4632147484",
+    "shop": "Etsy",
+    "sourceSection": "Coloring Books",
+    "sourceTitle": "Teen Punk Coloring Book Printable PDF, A4 & US Letter",
+    "verifiedOn": "2026-12-10",
     "isNew": true
   },
   {

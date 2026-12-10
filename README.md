@@ -1,6 +1,6 @@
 # Giggle Home
 
-Statische Webseite für GitHub Pages mit 85 Produkten: alle 68 öffentlich gelisteten Etsy-Artikel von GigglingHome und 17 bei KDP als Live bestätigte Taschenbücher. Katalogabgleich: 18. November 2026. Impressum und Datenschutzhinweise sind über die separate rechtliche Website verlinkt.
+Statische Webseite für GitHub Pages mit 87 Produkten: alle 69 öffentlich gelisteten Etsy-Artikel von GigglingHome und 18 bei KDP als Live bestätigte Taschenbücher. Katalogabgleich: 10. Dezember 2026. Impressum und Datenschutzhinweise sind über die separate rechtliche Website verlinkt.
 
 ## Vorschau
 
@@ -180,3 +180,11 @@ Der Seitencode verwendet weder Cookies noch Local Storage oder Session Storage. 
 Im Footer sind Impressum (`https://impressum.stefanmarx.de/`) und Datenschutz (`https://impressum.stefanmarx.de/datenschutz/`) in DE/EN und auf Mobilgeräten erreichbar. Die Datenschutzhinweise im separaten Projekt `../legal-pages` gelten nun ausdrücklich auch für die Produktseite. GitHub Pages protokolliert laut eigener Dokumentation Besucher-IP-Adressen zu Sicherheitszwecken; deshalb wird keine vollständige Datenfreiheit behauptet.
 
 Bei der Veröffentlichung beide Projekte gemeinsam berücksichtigen, damit die verlinkten Datenschutzhinweise zur ausgelieferten Produktseite passen. Diese Änderungen wurden zunächst lokal vorbereitet, nicht veröffentlicht.
+
+## Teenage Rebels ergänzt – 10.12.2026
+
+Das Taschenbuch **Giggle Friends: Teenage Rebels** wurde im KDP-Bücherregal als „Live“ bestätigt (ASIN B0HT6QY1YN); die öffentliche Amazon.com-Produktseite ist erreichbar. Die Etsy-Veröffentlichung **Teen Punk Coloring Book Printable PDF, A4 & US Letter** ist im aktiven Shop sichtbar (Listing 4632147484). Die Angebote sind getrennte Produkte: Paperback bei Amazon und digitales Malbuch bei Etsy.
+
+Die Website enthält jetzt 87 Produktkarten: 69 aktive Etsy-Artikel und 18 Live bestätigte KDP-Taschenbücher. Die aktuelle Rubrik Malbücher zum Ausdrucken zählt 11 Etsy-Angebote. Beide Neuheiten sind als Neu markiert und erscheinen in der kuratierten Vorauswahl zuerst. Das neue Cover ist auch im Einstieg zu sehen; die Etsy-Karte nutzt das quadratische Hauptbild, die Amazon-Karte das freigegebene Frontcover. Die Bilder stammen aus den aktuellen Dateien des Teenage-Rebels-Projekts.
+
+Katalogzahlen, Stand und DE/EN-Neuheitentexte sind aktualisiert. Nur lokal aktualisiert; kein Push oder Deployment.
