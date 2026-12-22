@@ -1,6 +1,14 @@
 # Giggle Home
 
-Statische Webseite für GitHub Pages mit 87 Produkten: alle 69 öffentlich gelisteten Etsy-Artikel von GigglingHome und 18 bei KDP als Live bestätigte Taschenbücher. Katalogabgleich: 10. Dezember 2026. Impressum und Datenschutzhinweise sind über die separate rechtliche Website verlinkt.
+Statische Webseite für GitHub Pages mit 92 Produkten: alle 69 öffentlich gelisteten Etsy-Artikel von GigglingHome und 23 bei KDP als Live bestätigte Taschenbücher. Katalogabgleich: 22. Dezember 2026. Impressum und Datenschutzhinweise sind über die separate rechtliche Website verlinkt.
+
+## Katalogabgleich vom 22.12.2026
+
+Alle 69 Etsy-IDs und sieben Spreadshop-Motive waren bereits enthalten. Fünf weitere Taschenbücher sind bei KDP live und auf Amazon erreichbar. Die Cover unter `assets/products/<ASIN>.jpg` stammen aus folgenden Quellen.
+
+- B0HW68DN2L und B0HVYS1WBG aus den A+-Vergleichsbildern 05 und 08 in `amazon_a_plus/christmas-en-v01`
+- B0HVRNGVQR und B0HVQWR3VH aus den deutschen Junior- und Teenage-Rebels-Umschlägen in `giggle-rebels`. Der Amazon-Titel der deutschen Teenage-Ausgabe verwendet „Giggle Friend“.
+- B0HKWMMGV8 aus `Cover-DE-rainbow-v2.pdf` vom 22.12.2026. Diese ältere Ausgabe hat eine eigene ASIN neben B0HM32BWGN.
 
 ## Vorschau
 

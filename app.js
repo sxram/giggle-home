@@ -49,7 +49,7 @@ function render(){
  if(state.sort==='newest')filtered.sort((a,b)=>Number(Boolean(b.isNew))-Number(Boolean(a.isNew)));
  if(['az','za'].includes(state.sort))filtered.sort((a,b)=>localizedProduct(a).title.localeCompare(localizedProduct(b).title,language)*(state.sort==='za'?-1:1));
  if(state.sort==='curated'&&state.category==='all'){
-  const featured=['B0HT6QY1YN','4632147484','B0HRX2B1KY','4619348944','B0HRSVLGH1','4618937709','B0HRQ1Y14Y','4618955213','4618940193','4617117961','4618949644','B0HQXTZCYX','B0HPLP58W4','4603169815','B0HM32BWGN','4587312441'];
+  const featured=['B0HW68DN2L','B0HVRNGVQR','B0HVYS1WBG','B0HVQWR3VH','B0HKWMMGV8','B0HT6QY1YN','4632147484','B0HRX2B1KY','4619348944','B0HRSVLGH1','4618937709','B0HRQ1Y14Y','4618955213','4618940193','4617117961','4618949644','B0HQXTZCYX','B0HPLP58W4','4603169815','B0HM32BWGN','4587312441'];
   filtered.sort((a,b)=>(featured.includes(a.id)?featured.indexOf(a.id):999)-(featured.includes(b.id)?featured.indexOf(b.id):999));
  }
  grid.replaceChildren(...filtered.map(card));document.querySelector('#count').textContent=filtered.length+' '+(filtered.length===1?t().one:t().many);document.querySelector('#empty').hidden=filtered.length!==0;
@@ -76,13 +76,13 @@ function applyLanguage(){
  set('.hero h1','Kleine Köpfe.<br>Große <span>Fantasie.</span>'+underline,'Little minds.<br>Big <span>imagination.</span>'+underline);
  set('.intro','Ein bisschen wild. Ein bisschen wundervoll.<br>Malabenteuer, Punk-Shirts und bunte Poster –<br>als Lieblingsstück oder direkt zum Ausdrucken.','A little wild. A little wonderful.<br>Coloring adventures, punk tees and colorful posters –<br>as a favorite keepsake or ready to print at home.');
  set('.hero-copy > .button','Produkte entdecken <span>↘</span>','Explore products <span>↘</span>');
- set('.hero-note','Neu dabei: Teenage Rebels – als Buch und zum Ausdrucken.','New arrival: Teenage Rebels – as a paperback and printable.');
+ set('.hero-note','Neu dabei: Weihnachten auf Jinglebell Castle und zwei Rebels-Bücher auf Deutsch.','New arrival: Christmas at Jinglebell Castle and two Rebels books in German.');
  set('.world.punk .eyebrow','FÜR KLEINE REBELLEN','FOR LITTLE REBELS');
  set('.world.punk p','Young Rebels, Junior Rebels &amp; Shirts mit Eigensinn.','Young Rebels, Junior Rebels &amp; tees with attitude.');
  set('.world.kids .eyebrow','FÜR GROSSE TRÄUMER','FOR BIG DREAMERS');
  set('.world.kids p','Dumplings, Tierfreunde &amp; ein Jahr voller Abenteuer.','Dumplings, animal friends &amp; a year of adventures.');
- set('.catalog-heading .eyebrow','UNSERE PRODUKTE · STAND 10.12.2026','OUR PRODUCTS · UPDATED DECEMBER 10, 2026');
- set('.catalog-intro','Als Buch, zum Anziehen oder zum Selbstausdrucken: Entdecke alle 69 Etsy-Artikel und 18 veröffentlichte Bücher bei Amazon. Digitale Downloads und gedruckte Produkte sind getrennt gekennzeichnet.','As a book, to wear or to print at home: explore all 69 Etsy listings and 18 published books on Amazon. Digital downloads and printed products are clearly labeled.');
+ set('.catalog-heading .eyebrow','UNSERE PRODUKTE · STAND 22.12.2026','OUR PRODUCTS · UPDATED DECEMBER 10, 2026');
+ set('.catalog-intro','Als Buch, zum Anziehen oder zum Selbstausdrucken: Entdecke alle 69 Etsy-Artikel und 23 veröffentlichte Bücher bei Amazon. Digitale Downloads und gedruckte Produkte sind getrennt gekennzeichnet.','As a book, to wear or to print at home: explore all 69 Etsy listings and 23 published books on Amazon. Digital downloads and printed products are clearly labeled.');
  set('.catalog-heading h2','Bunte Bücher, wilde Shirts <i>&amp; mehr.</i>','Colorful books, wild tees <i>&amp; more.</i>');
  set('#sort option[value="newest"]','Neuheiten zuerst','New arrivals first');
  attr('#search','placeholder','Produkte suchen …','Search products …');
@@ -113,7 +113,7 @@ function applyLanguage(){
  attr('.qr-image-link','aria-label','Giggle Home über den QR-Link öffnen','Open Giggle Home using the QR link');
  attr('.qr-image-link img','alt','QR-Code zur Giggle-Home-Webseite','QR code linking to the Giggle Home website');
 
- set('.demo-note','Produktkatalog · Stand 10.12.2026 · Einkauf und aktuelle Preise direkt bei Amazon, Etsy oder Spreadshop.','Product catalog · Updated December 10, 2026 · Shop and check current prices on Amazon, Etsy or Spreadshop.');
+ set('.demo-note','Produktkatalog · Stand 22.12.2026 · Einkauf und aktuelle Preise direkt bei Amazon, Etsy oder Spreadshop.','Product catalog · Updated December 22, 2026 · Shop and check current prices on Amazon, Etsy or Spreadshop.');
  attr('nav','aria-label','Hauptnavigation','Main navigation');attr('.footer-social','aria-label','Giggle Punk auf Social Media','Giggle Punk on social media');attr('.language-switch','aria-label','Sprache wählen','Choose language');
  attr('.worlds','aria-label','Unsere Welten','Our worlds');attr('.world-filters','aria-label','Produktwelt','Product world');attr('.category-filters','aria-label','Produkttyp','Product category');
  attr('#sort','aria-label','Produkte sortieren','Sort products');attr('.endnote-actions','aria-label','Unsere Shops','Our shops');
